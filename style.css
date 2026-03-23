@@ -1,0 +1,57 @@
+header{
+    background-color: rgb(37, 37, 37);
+    height: 20%;
+    min-width: 100%;
+    margin: 0px;
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+    word-spacing: 50px;
+    color: rgb(13, 124, 13);
+      font-family: "Bitcount Prop Single", system-ui;
+}
+body{
+margin: 0px;
+font-family: "monaco",monospace;
+letter-spacing: 1px;
+}
+.linki{
+margin-bottom: 0px;
+margin-top: auto;
+
+}
+.br{
+line-height: 30px;
+}
+.jpn{
+padding-top: 0,2%;
+margin: 0px;
+font-size: 100px;
+}
+a{
+color: rgb(13, 124, 13);
+text-decoration: none;
+font-size: 40px;
+}
+.inf{
+overflow: hidden;
+border-style: solid;
+border-radius: 30px;
+margin-left: auto;
+margin-right: auto;
+text-align: center;
+padding: 0px;
+margin-top: 10%;
+width: 1000px;
+font-size: 23px;
+font-weight: bold;
+background-color: rgb(65, 65, 65);
+}
+footer{
+    background-color: rgb(37, 37, 37);
+    height: 20%;
+    font-weight: bold;
+    font-size: 30px;
+    color: rgb(13, 124, 13);
+    text-align: center;
+}
